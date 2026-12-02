@@ -1,0 +1,19 @@
+name: BansheNoodle
+version: '${project.version}'
+main: pl.banshels.noodle.BansheNoodle
+api-version: '1.21'
+description: Swiat noodle, /noodle i /spawn
+commands:
+  noodle:
+    description: Teleportuje na swiat noodle (OP - tez innych graczy i ustawianie spawnu)
+    usage: /noodle [nick|spawn|setspawn <nick>|install]
+  spawn:
+    description: (OP) Teleportuje na overworld 0 90 0
+    usage: /spawn
+permissions:
+  banshels.noodle:
+    description: Pozwala uzywac /noodle (teleport siebie na swiat noodle)
+    default: true
+  banshels.noodle.admin:
+    description: Komendy OP - /noodle (nick), spawn, setspawn, install oraz /spawn
+    default: op
